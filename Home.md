@@ -10,6 +10,20 @@ Voor de nieuwe sprint moesten we weer bedenken welke post-routes we willen gebru
 
 Hiervoor heb ik ook weer een nieuw UML diagram voor getekend, deze is hieronder ingevoegd:
 
+![IMG_4605](https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/4d2793ec-acbf-4bd7-a86c-b9f86679d7b0)
+
+### POST-ROUTES
+
+Omdat ik nog een vraag had over de toevoeging van de nieuwe tabbellen aan de API ben ik nog bij een docent langsgeweest om te kijken hoe het in elkaar zat. hier hebben we dan nog een ander soort UML diagram gemaakt waarvan de post-routes ook echt worden gebruikt. 
+Hieronder heb ik daarvan een image ingevoegd:
+
+![IMG_4563 (1)](https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/37a5616f-6cb0-4418-936b-1c3b2b0907be)
+
+
+
+
+
+
 
 ## Ontwerpen
 
@@ -17,16 +31,47 @@ Hiervoor heb ik ook weer een nieuw UML diagram voor getekend, deze is hieronder 
 
 Ook ben ik alvast begonnen met nieuwe schetsen te maken. Dit was erg lastig omdat het een groot systeem is dat ook responsive moet zijn. De kans op design flaws is ook heel groot aangezien er veel mensen in de lijst moeten zitten die allemaal een rating willen achterlaten.
 
+Hieronder heb ik een paar basic schetsen ingevoegd:
+
+![IMG_4601](https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/6ea69fe3-3244-494f-9b85-96edbbfd3da0)
+![IMG_4602](https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/f2f7221c-6a09-472b-844c-c8a061fc3772)
+![IMG_4603](https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/9c7aad4a-5a3d-4994-9deb-b2ec3a4a4abb)
+
 
 
 ### HTML Breakdown schets
 
+Toen ik over het design uit was heb ik nog een kleine breakdownschets gemaakt met de HTML die ik nodig heb, deze heb ik hieronder ingevoegd:
+
+![IMG_4604](https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/f747bb2e-e4b9-49fd-be3d-91773075a83f)
+
+
 
 ### Ontwerp in Figma
 
+Ten slotte ben ik ook nog in Figma bezig geweest om het beter in beeld te krijgen. Ik heb hier 3 verschillende states ontworpen waarin het systeem zich bevind. Hieronder heb ik een link ingevoegd:
+
+https://www.figma.com/file/bWmYaP2CBNsAimIO2CI9q9/Untitled?type=design&node-id=0%3A1&mode=design&t=CTNPoTmodIOe39PH-1
 
 
-### Schetsen
+## Bouwen
+
+In deze week ben ik ook begonnen met het bouwen van dit systeem. Het lastige hier was het bouwen van de sterretjes. Deze moeten goed toegankelijk zijn en werken met de database. In de code hieronder heb ik gebruik gemaakt van een partial zodat ik niet elke keer het form moet herschrijven. Ook maak ik hier gebruik van type zodat elke ster rating zijn eigen waarde heeft.
+
+
+```
+<ul>
+        <li><%- include('./partials/rating', {type: 'Keuken'}) %><p>Keuken</p></li>
+        <li><%- include('./partials/rating', {type: 'Tuin'}) %><p>Tuin</p></li>
+        <li><%- include('./partials/rating', {type: 'Ligging'}) %><p>Ligging</p></li>
+        <li><%- include('./partials/rating', {type: 'Badkamer'}) %><p>Badkamer</p></li>
+        <li><%- include('./partials/rating', {type: 'Prijs'}) %><p>Prijs</p></li>
+        <li><%- include('./partials/rating', {type: 'Oppervlakte'}) %><p>Oppervlakte</p></li>
+        <li><button type="submit"><p>+ Voeg critirea toe</button></p></li>
+    </ul>
+```
+
+
 
 
 
@@ -54,12 +99,6 @@ Hieronder heb ik mijn code en een foto neergezet:
 <img width="500" alt="Scherm­afbeelding 2024-03-25 om 13 50 45" src="https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/3a96ab71-fdd8-4717-9184-e6a504fbe547">
 
 <img width="500" alt="Scherm­afbeelding 2024-03-25 om 13 57 45" src="https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/assets/144007686/8da4074d-2e9c-4d5d-a439-4233affaa1dc">
-
-
-
-
-
-
 
 
 * Gap
@@ -93,3 +132,9 @@ Hieronder heb ik mijn code en een foto neergezet:
 Ook kreeg ik nog een tip om naar focus-visible te kijken. Dit wordt gebruikt voor tabben op de website en een element kan hiermee een outline krijgen. Net zoals gap is het nog een redelijk nieuwe functie aangezien dit pas in 2021 uitkwam. Dus kunnen gebruikers van een oudere web versie het niet gebruiken en komt er waarschijnlijk een 'normale' focus voor in de plaats.
 
 * style type
+
+
+
+
+
+

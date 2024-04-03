@@ -1,27 +1,37 @@
-# 18 Maart
+# 18-23 Maart
 
 ## Analyseren
 
 Voor deze sprint ligt de focus op progressive enhancement. Dit betekent dat de gebruiker alsnog de gebiste functioneel kan gebruiken als er iets niet werkt. Dan moet je bijvoorbeeld denken aan javascript dat niet kan inladen of als een bepaald attribuut niet bestaat in die browser.
 
+### Post routes
+
+Voor de nieuwe sprint moesten we weer bedenken welke post-routes we willen gebruiken. We kwamen erachter dat we users, ratings en notities nodig hebben voor de api. Deze moeten ook allemaal aan elkaar gekoppeld worden.
+
+Hiervoor heb ik ook weer een nieuw UML diagram voor getekend, deze is hieronder ingevoegd:
+
+
 ## Ontwerpen
+
+### Schetsen 
+
+Ook ben ik alvast begonnen met nieuwe schetsen te maken. Dit was erg lastig omdat het een groot systeem is dat ook responsive moet zijn. De kans op design flaws is ook heel groot aangezien er veel mensen in de lijst moeten zitten die allemaal een rating willen achterlaten.
+
+
+
+### HTML Breakdown schets
+
+
+### Ontwerp in Figma
+
+
 
 ### Schetsen
 
-Voor deze sprint 
 
 
 
-
-
-
-
-
-
-
-
-
-# 25 Maart
+# 25-30 Maart
 
 ## Analyseren
 
@@ -29,7 +39,7 @@ Voor deze sprint
 
 Vandaag kregen we de opdracht om in kaart te brengen welke attributen binnen HTML en CSS niet gebruikt kunnen worden in alle browsers. Soms kan het voorkomen dat een attribuut pas kort bestaat dus niet werkt op oude apparaten. En daarbij de vraag wat je er tegen kan doen.
 
-Ik heb 5 verschillende attributen uitgekozen dit zijn:
+Ik heb 5 verschillende attributen uitgekozen dit zijn: 
 
 * Resize
 

@@ -1,3 +1,26 @@
+# 18 Maart
+
+## Analyseren
+
+Voor deze sprint ligt de focus op progressive enhancement. Dit betekent dat de gebruiker alsnog de gebiste functioneel kan gebruiken als er iets niet werkt. Dan moet je bijvoorbeeld denken aan javascript dat niet kan inladen of als een bepaald attribuut niet bestaat in die browser.
+
+## Ontwerpen
+
+### Schetsen
+
+Voor deze sprint 
+
+
+
+
+
+
+
+
+
+
+
+
 # 25 Maart
 
 ## Analyseren

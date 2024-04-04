@@ -137,4 +137,23 @@ Ook kreeg ik nog een tip om naar focus-visible te kijken. Dit wordt gebruikt voo
 
 
 
+# Donderdag 4 April
+## Testen
 
+Op deze dag hebben we weer een springreview gehad van Funda. Hier hebben we ons werk weer laten zien en daarbij ook weer feedback gekregen. De feedback die ik heb gekregen is op 4 verschillende punten namelijk:
+
+1. Let op de styling
+
+Ik heb mijn pagina nog niet helemaal goed gestyled en gefocust op de huisstijl omdat ik daarvoor nog geen tijd had. Dus dit moet ik voor de volgende keer nog doen.
+
+2. Kijk even naar de delete button.
+
+Het tweede dat ik als feedback kreeg was het verplaatsen of dupliceren van de delete button. Als er nu op wordt geklikt dan wordt zowel de sterren rating als de notities verwijderd. Ik kan dit oplossen door een nieuwe knop toe te voegen of door de huidige op een andere plek neer te zetten. 
+
+3. Gebruik andere avatars of namen
+
+Momenteel gebruik ik nog voor elk persoon de zelfde avatar. Ik ben nog aan het wachten tot de database wordt aangevuld met users. Vanaf dan kan ik verschillende avatars en namen gaan gebruiken. 
+
+4. Goed bezig! 
+
+Ook kreeg ik positieve feedback over het gemaakte werk. Zo was het plan erg goed en was er al over nagedacht hoe het met de database gekoppeld moet worden. 

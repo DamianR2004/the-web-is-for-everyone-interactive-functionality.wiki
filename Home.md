@@ -151,7 +151,16 @@ Het tweede is gebruik maken van de checked pseudo-class. In de CSS heb ik de cod
 
 https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/blob/f122693a48ef75e67d86048017582f39dbcef31d/public/style.css#L236-L259
 
+## Analyseren
+####  User Stories
 
+Met dit werk heb ik op de laatste 2 van de user stories gewerkt. Dit waren:
+
+As a User, I want to be able to create custom ratting points so that so I have a better control over qualities of the object that I value.
+
+As a User, I want be able to create custom lists of houses that can then be shared with another user so that we can together and on asynchronous way veto or approve houses that we like.
+
+De user stories heb ik 'opgelost' door rating points (met sterren) toe te voegen aan de pagina. Daarbij is het voor de gebruiker nog mogelijk om nog extra criteria-punten aan te maken. Zo kan de gebruiker bijvoorbeeld een zwembad of openbaar vervoer in de buurt beoordelen. Het systeem voor het toevoegen van huizen aan een lijst had ik in de vorige sprint al gemaakt.
 
 
 

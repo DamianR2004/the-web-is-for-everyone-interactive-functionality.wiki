@@ -184,3 +184,8 @@ Momenteel gebruik ik nog voor elk persoon de zelfde avatar. Ik ben nog aan het w
 4. Goed bezig! 
 
 Ook kreeg ik positieve feedback over het gemaakte werk. Zo was het plan erg goed en was er al over nagedacht hoe het met de database gekoppeld moet worden. En hoe ik al progressive enhancement in mijn pagina heb verwerkt.
+
+
+Ook heb ik alvast deze issues aangemaakt voor de volgende sprint:
+
+https://github.com/DamianR2004/user-experience-enhanced-website/issues

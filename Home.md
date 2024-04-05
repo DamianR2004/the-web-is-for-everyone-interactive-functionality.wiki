@@ -133,6 +133,19 @@ Ook kreeg ik nog een tip om naar focus-visible te kijken. Dit wordt gebruikt voo
 
 * style type
 
+## Bouwen
+
+Deze week heb ik ook gefocust op het gebruik van Progressive enhancement binnen mijn site. Ik heb dit op 2 verschillende manieren gedaan namelijk:
+
+* Aparte pagina met overlay gebruiken i.p.v. dialog
+
+* Ster rating met checked
+
+Het eerste wat ik in mijn design heb gemaakt is een aparte pagina voor de rating en notities. Eerst was ik van plan een dialog of popover te gebruiken maar als javascript voor de gebruiker niet werkt of aanstaat dan werkt de site niet meer. Mocht het bij de gebruiker wel werken kan je met een support het aan of uit zette.
+
+Het tweede is gebruik maken van de checked pseudo-class. In de CSS heb ik de code geschreven in een has attribuut. Het enige probleem is dat deze functie nog erg nieuw is en niet in oudere browsers werkt. Met checked is het alsnog mogelijk dat de gebruiker kan zien hoeveel sterren hij of zij heeft achtergelaten. 
+
+
 
 
 

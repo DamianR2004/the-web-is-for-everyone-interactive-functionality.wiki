@@ -141,10 +141,15 @@ Deze week heb ik ook gefocust op het gebruik van Progressive enhancement binnen 
 
 * Ster rating met checked
 
-Het eerste wat ik in mijn design heb gemaakt is een aparte pagina voor de rating en notities. Eerst was ik van plan een dialog of popover te gebruiken maar als javascript voor de gebruiker niet werkt of aanstaat dan werkt de site niet meer. Mocht het bij de gebruiker wel werken kan je met een support het aan of uit zette.
+Het eerste wat ik in mijn design heb gemaakt is een aparte pagina voor de rating en notities. Eerst was ik van plan een dialog of popover te gebruiken maar als javascript voor de gebruiker niet werkt of aanstaat dan werkt de site niet meer. Met een support attribuut kan je dit ombuigen.
+
+https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/blob/f122693a48ef75e67d86048017582f39dbcef31d/views/lijst.ejs#L17
 
 Het tweede is gebruik maken van de checked pseudo-class. In de CSS heb ik de code geschreven in een has attribuut. Het enige probleem is dat deze functie nog erg nieuw is en niet in oudere browsers werkt. Met checked is het alsnog mogelijk dat de gebruiker kan zien hoeveel sterren hij of zij heeft achtergelaten. 
 
+[MDN :has](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
+
+https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/blob/f122693a48ef75e67d86048017582f39dbcef31d/public/style.css#L236-L259
 
 
 
@@ -169,4 +174,4 @@ Momenteel gebruik ik nog voor elk persoon de zelfde avatar. Ik ben nog aan het w
 
 4. Goed bezig! 
 
-Ook kreeg ik positieve feedback over het gemaakte werk. Zo was het plan erg goed en was er al over nagedacht hoe het met de database gekoppeld moet worden. 
+Ook kreeg ik positieve feedback over het gemaakte werk. Zo was het plan erg goed en was er al over nagedacht hoe het met de database gekoppeld moet worden. En hoe ik al progressive enhancement in mijn pagina heb verwerkt.
